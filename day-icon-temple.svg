@@ -1,0 +1,19 @@
+<svg width="120" height="84" viewBox="0 0 120 84" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="120" height="84" rx="18" fill="url(#bg)"/>
+  <circle cx="95" cy="18" r="7" fill="#F8E58E"/>
+  <path d="M10 65C31 60 50 60 72 64C88 67 101 67 110 64V72H10V65Z" fill="#E7D4AE"/>
+  <path d="M22 40H98L92 46H28L22 40Z" fill="#8E4B28"/>
+  <path d="M28 40L60 24L92 40H28Z" fill="#A75D31"/>
+  <rect x="33" y="46" width="54" height="18" rx="4" fill="#D4A06A"/>
+  <rect x="41" y="49" width="6" height="15" rx="2" fill="#8A4B28"/>
+  <rect x="57" y="49" width="6" height="15" rx="2" fill="#8A4B28"/>
+  <rect x="73" y="49" width="6" height="15" rx="2" fill="#8A4B28"/>
+  <path d="M44 24H76L72 28H48L44 24Z" fill="#7C4321"/>
+  <path d="M10 53C26 48 46 46 65 48C85 50 100 48 110 42V48C100 52 87 54 72 54C54 54 36 51 19 52C15 52 12 52 10 53Z" fill="#D5E9F4" opacity="0.72"/>
+  <defs>
+    <linearGradient id="bg" x1="60" y1="0" x2="60" y2="84" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E4F5FF"/>
+      <stop offset="1" stop-color="#FFF4DA"/>
+    </linearGradient>
+  </defs>
+</svg>

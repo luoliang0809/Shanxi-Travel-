@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>山西全域 AI 旅游助手 MVP</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Ma+Shan+Zheng&family=Noto+Serif+SC:wght@500;700&family=Noto+Sans+SC:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="page-bg"></div>
+  <div class="page-orb orb-left"></div>
+  <div class="page-orb orb-right"></div>
+  <main class="app-shell">
+    <section class="phone-frame">
+      <div class="phone-notch">
+        <span>9:41</span>
+        <div class="signal-icons">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+
+      <section id="screen-home" class="screen active">
+        <div class="hero-card">
+          <div class="hero-top">
+            <button class="pill location-pill" aria-label="当前位置山西">
+              <span class="pill-icon">📍</span>
+              <span>山西</span>
+              <span class="pill-arrow">›</span>
+            </button>
+            <button class="ghost-icon bell-icon" aria-label="消息提醒">🔔</button>
+          </div>
+          <div class="hero-art scenic-hero">
+            <img class="hero-visual" src="./hero-shanxi-home.png" alt="山西首页主视觉图">
+          </div>
+          <div class="hero-copy">
+            <h1>一键玩懂山西</h1>
+            <p>山西全域 AI 旅游助手</p>
+          </div>
+        </div>
+
+        <p class="hero-tip">选个目的地，今天就把山西玩明白。</p>
+
+        <div class="entry-grid">
+          <button class="entry-card warm" data-entry="province">
+            <img class="entry-visual" src="./entry-province.png" alt="山西全省入口图">
+            <span class="entry-badge">经典线</span>
+            <strong>玩整个山西</strong>
+            <small>经典路线，一路玩顺</small>
+            <span class="entry-arrow">→</span>
+          </button>
+          <button class="entry-card mint" data-entry="city">
+            <img class="entry-visual" src="./entry-city.png" alt="单城市入口图">
+            <span class="entry-badge">轻出行</span>
+            <strong>玩一个城市</strong>
+            <small>半天起步，也能玩好</small>
+            <span class="entry-arrow">→</span>
+          </button>
+        </div>
+
+        <section class="quick-section">
+          <div class="section-title">
+            <span class="dot hot"></span>
+            <h2>热门快捷入口</h2>
+          </div>
+          <div class="quick-grid" id="quickRoutes"></div>
+        </section>
+      </section>
+
+      <section id="screen-form" class="screen">
+        <header class="screen-header">
+          <button class="back-btn" data-back="home">‹</button>
+          <div>
+            <h2>定制你的行程</h2>
+            <p>按你的时间和偏好生成专属攻略</p>
+          </div>
+          <span class="header-badge">🧳</span>
+        </header>
+
+        <div class="form-sections" id="formSections"></div>
+
+        <button id="generateBtn" class="primary-btn">生成我的攻略</button>
+      </section>
+
+      <section id="screen-result" class="screen">
+        <header class="screen-header result-header">
+          <button class="back-btn" data-back="form">‹</button>
+          <div>
+            <h2>你的山西攻略</h2>
+            <p>系统已按你的条件做了路线判断</p>
+          </div>
+          <button class="ghost-icon" id="shareBtn" aria-label="分享">↗</button>
+        </header>
+
+        <div class="result-scroll" id="resultContainer"></div>
+
+        <footer class="result-actions">
+          <button class="secondary-btn" id="copyBtn">复制攻略</button>
+          <button class="primary-btn compact" id="downloadBtn">下载长图</button>
+        </footer>
+      </section>
+
+      <nav class="bottom-nav">
+        <button class="nav-item active" data-nav="home">
+          <img class="nav-icon" src="./nav-home.svg" alt="首页">
+          <small>首页</small>
+        </button>
+        <button class="nav-item" data-nav="form">
+          <img class="nav-icon" src="./nav-guide.svg" alt="攻略">
+          <small>攻略</small>
+        </button>
+        <button class="nav-item" data-nav="result">
+          <img class="nav-icon" src="./nav-trip.svg" alt="行程">
+          <small>行程</small>
+        </button>
+      </nav>
+    </section>
+  </main>
+
+  <template id="longImageTemplate">
+    <article class="long-card" id="longImageCard"></article>
+  </template>
+
+  <script src="./app.js"></script>
+</body>
+</html>
